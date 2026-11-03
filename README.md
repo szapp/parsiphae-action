@@ -34,8 +34,8 @@ name: scripts
 on:
   push:
     paths:
-      - '**.src'
-      - '**.d'
+      - "**.src"
+      - "**.d"
 
 # These permissions are necessary for creating the check runs
 permissions:
@@ -100,8 +100,8 @@ name: scripts
 on:
   push:
     paths:
-      - '**.src'
-      - '**.d'
+      - "**.src"
+      - "**.d"
   check_run:
     types: completed
 
